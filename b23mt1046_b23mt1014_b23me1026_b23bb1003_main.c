@@ -237,6 +237,6 @@ int main()
     }
 
    
-    printf("\n"); // Print a newline aft
+    printf("\n"); // Print a newlin
     return 0;
 }
